@@ -1,8 +1,7 @@
 ## Gabriel Samberg
 
-I am finishing my M.Sc. in Applied Mathematics at Tel Aviv University (TAU), with a focus on mathematically grounded approaches to data analysis and machine learning.
+I’m a PhD student in Applied Mathematics at Tel Aviv University (TAU). My research focuses on optimal transport and statistical learning, with applications to data matching, clustering, and generative modeling.
 
-My work spans optimal transport, data matching and clustering, statistics, and applied machine learning. I conduct validated research and am comfortable reading, analyzing, and implementing research papers, moving between theory, algorithms, and empirical evaluation.
 
 ### Research Interests
 
